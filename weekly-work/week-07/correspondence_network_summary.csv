@@ -1,0 +1,2 @@
+model,nodes,undirected_edges,self_loops_excluded,density,average_degree,connected_components,component_sizes,is_connected,path_measures_based_on,nodes_in_path_calculation,nodes_excluded_from_path_measures,average_shortest_path_length,diameter
+unweighted undirected projection,41,55,0,0.0671,2.6829,1,41,True,whole network,41,0,3.8878,9
